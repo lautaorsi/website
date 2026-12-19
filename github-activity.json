@@ -1,6 +1,12 @@
 [
   {
     "repo": "Facultad",
+    "message": "Changed nested repos to normal folders",
+    "date": "2026-12-18 01:20:50 UTC",
+    "url": "https://github.com/lautaorsi/Facultad/compare/9e755093cb...17e4f99882"
+  },
+  {
+    "repo": "Facultad",
     "message": "More folders",
     "date": "2026-12-18 01:26:58 UTC",
     "url": "https://github.com/lautaorsi/Facultad/compare/17e4f99882...38afd6a14f"
